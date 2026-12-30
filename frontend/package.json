@@ -50,7 +50,7 @@
     "node": ">=22.12.0"
   },
   "overrides": {
-    "minimatch": "^11.0.5",
+    "minimatch": "^11.0.31",
     "js-beautify": {
       "glob": "^14.0.4"
     }
